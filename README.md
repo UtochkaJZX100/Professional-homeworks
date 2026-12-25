@@ -8,4 +8,4 @@
    https://github.com/UtochkaJZX100/Professional-homeworks/blob/dda08951b596a2f150713c2eecbe7f992afcb3aa/2.png
 
 4) Настроен dashboard “Node Exporter Full” (ID: 1860), производящий мониторинг машины с адресом 192.168.10.223:
-   https://github.com/UtochkaJZX100/Professional-homeworks/blob/dda08951b596a2f150713c2eecbe7f992afcb3aa/3.png
+   https://github.com/UtochkaJZX100/Professional-homeworks/blob/9d6046b8ceff204186511d99079b53efed10bc84/3.png
